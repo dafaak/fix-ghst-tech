@@ -545,24 +545,20 @@
             </div>
 
             <!-- Condiciones de dominio y 7 días de ajustes iniciales -->
-            <p class="text-xs text-slate-300 leading-relaxed border-l-2 border-ghstBlue pl-3.5">
-              <strong class="text-white font-semibold">Condiciones Landing Pages:</strong> La adquisición del dominio corre a cargo del cliente y queda registrado a su nombre. Incluye entrega inicial y <strong class="text-white font-semibold">7 días de ajustes iniciales</strong> tras publicar; cambios posteriores se cotizan aparte.
-            </p>
-
-            <!-- Apps y Herramientas Digitales: mismo ancho del sitio, en columna y con imágenes completas -->
+            <!-- Apps y Herramientas Digitales: mismo ancho del sitio, en columna y con imágenes completas en hover -->
             <div class="space-y-4">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-t border-white/10 pt-6">
                 <div>
                   <p class="text-[11px] font-bold uppercase tracking-wider text-blue-200">Apps propias · GHST TECH</p>
                   <h3 class="font-heading font-bold text-lg sm:text-xl text-white">Tarjetas Digitales y Enlaces Acortados</h3>
                 </div>
-                <p class="text-xs text-slate-300">Revisa la vista completa o ábrelas en una pestaña nueva.</p>
+                <p class="text-xs text-slate-300">Pasa el cursor sobre cada bloque para ver su captura completa o ábrelos en una pestaña nueva.</p>
               </div>
 
-              <div class="grid grid-cols-1 gap-6 text-xs sm:text-sm">
+              <div class="grid grid-cols-1 gap-5 text-xs sm:text-sm">
                 <!-- Tarjetas Digitales -->
-                <div class="rounded-2xl bg-ghstCarbon/90 border border-ghstBlue/35 p-5 sm:p-6 space-y-4 flex flex-col justify-between shadow-sm">
-                  <div class="space-y-3.5">
+                <div class="group rounded-2xl bg-ghstCarbon/90 border border-ghstBlue/35 p-5 sm:p-6 space-y-4 flex flex-col justify-between shadow-sm hover:border-ghstBlue transition-colors">
+                  <div class="space-y-3">
                     <div class="flex items-center justify-between gap-2">
                       <p class="font-heading font-bold text-base text-white">Tarjetas Digitales</p>
                       <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-ghstBlue/20 text-blue-200">Listas para QR</span>
@@ -583,14 +579,16 @@
                       </li>
                     </ul>
 
-                    <!-- Captura completa de Tarjeta Digital -->
-                    <img
-                      src="tarjeta.png"
-                      alt="Vista previa de la tarjeta digital de GHST TECH"
-                      loading="lazy"
-                      class="ghst-photo w-full h-auto object-contain rounded-xl mx-auto"
-                      data-fallback-label="Tarjeta Digital · GHST TECH"
-                    />
+                    <!-- Burbuja flotante de captura de Tarjeta Digital visible al hacer hover -->
+                    <div class="pointer-events-none opacity-0 scale-95 translate-y-2 transition-all duration-200 ease-out group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0 absolute left-1/2 -translate-x-1/2 bottom-full mb-3 z-30 w-72 sm:w-80 rounded-2xl bg-ghstCarbon border border-ghstBlue/50 p-2 shadow-2xl">
+                      <img
+                        src="tarjeta.png"
+                        alt="Vista previa de la tarjeta digital de GHST TECH"
+                        loading="lazy"
+                        class="ghst-photo w-full h-auto max-h-[65vh] object-contain rounded-xl mx-auto"
+                        data-fallback-label="Tarjeta Digital · GHST TECH"
+                      />
+                    </div>
                   </div>
 
                   <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/10">
@@ -613,8 +611,8 @@
                 </div>
 
                 <!-- Enlaces Acortados -->
-                <div class="rounded-2xl bg-ghstCarbon/90 border border-ghstBlue/35 p-5 sm:p-6 space-y-4 flex flex-col justify-between shadow-sm">
-                  <div class="space-y-3.5">
+                <div class="group rounded-2xl bg-ghstCarbon/90 border border-ghstBlue/35 p-5 sm:p-6 space-y-4 flex flex-col justify-between shadow-sm hover:border-ghstBlue transition-colors">
+                  <div class="space-y-3">
                     <div class="flex items-center justify-between gap-2">
                       <p class="font-heading font-bold text-base text-white">Enlaces Acortados</p>
                       <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-ghstBlue/20 text-blue-200">shrt.ghst.tech</span>
@@ -635,14 +633,16 @@
                       </li>
                     </ul>
 
-                    <!-- Captura completa de panel de Enlaces Acortados -->
-                    <img
-                      src="shrt.png"
-                      alt="Vista previa del panel de control de enlaces acortados GHST TECH"
-                      loading="lazy"
-                      class="ghst-photo w-full h-auto object-contain rounded-xl mx-auto"
-                      data-fallback-label="Panel de Control · shrt.ghst.tech"
-                    />
+                    <!-- Burbuja flotante de captura de Enlaces Acortados visible al hacer hover -->
+                    <div class="pointer-events-none opacity-0 scale-95 translate-y-2 transition-all duration-200 ease-out group-hover:opacity-100 group-hover:scale-100 group-hover:translate-y-0 absolute left-1/2 -translate-x-1/2 bottom-full mb-3 z-30 w-80 sm:w-96 rounded-2xl bg-ghstCarbon border border-ghstBlue/50 p-2 shadow-2xl">
+                      <img
+                        src="shrt.png"
+                        alt="Vista previa del panel de control de enlaces acortados GHST TECH"
+                        loading="lazy"
+                        class="ghst-photo w-full h-auto max-h-[65vh] object-contain rounded-xl mx-auto"
+                        data-fallback-label="Panel de Control · shrt.ghst.tech"
+                      />
+                    </div>
                   </div>
 
                   <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-white/10">
