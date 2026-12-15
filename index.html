@@ -1,920 +1,1006 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>fix.ghst.tech | Soporte Técnico PC y Landing Pages — GHST TECH Machachi</title>
-  <meta
-          name="description"
-          content="fix.ghst.tech por GHST TECH: mantenimiento preventivo, optimización de software, upgrades de hardware y landing pages para negocios en Machachi. Atención remota, retiro/entrega y previa cita."
-  />
-<link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%234279F5'/%3E%3Cpath d='M68.2 12.2C44.8 12.2 35.4 28.4 35.4 51.6C35.4 67.8 27.6 79.6 10.6 85.4C19.8 92.4 30.8 92.8 39.2 88.2C45.2 85.0 51.6 90.4 47.2 103.6C58.8 104.2 68.4 97.6 75.6 90.4C80.8 85.2 86.2 86.2 90.4 92.8C99.6 86.2 103.2 66.8 103.2 48.2C103.2 26.8 90.4 12.2 68.2 12.2Z' fill='%23FFFFFF' stroke='%2305070A' stroke-width='7.4' stroke-linecap='round' stroke-linejoin='miter' stroke-miterlimit='10'/%3E%3Crect x='61.2' y='41.4' width='8.2' height='11.4' rx='4.1' fill='%2305070A'/%3E%3Crect x='81.6' y='41.4' width='8.2' height='11.4' rx='4.1' fill='%2305070A'/%3E%3Cpath d='M69.8 58.6C71.5 62.6 78.9 62.6 80.6 58.6' stroke='%2305070A' stroke-width='5.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+  <html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fix.ghst.tech | Soporte Técnico PC y Landing Pages — GHST TECH Machachi</title>
+    <meta
+      name="description"
+      content="fix.ghst.tech por GHST TECH: mantenimiento preventivo, optimización de software, upgrades de hardware y landing pages para negocios en Machachi. Atención remota, retiro/entrega y previa cita."
     />
-  <!-- Tipografías Montserrat (encabezados) e Inter (textos) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Favicon oficial GHST TECH -->
   <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
-          rel="stylesheet"
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' rx='26' fill='%234279F5'/%3E%3Cpath d='M67 16C45 16 36 31 36 53C36 70 28 80 14 85C21 91 31 92 39 88C45 85 50 90 46 101C55 104 66 98 73 91C79 85 84 87 88 92C96 86 101 68 101 49C101 29 88 16 67 16Z' fill='%23FFFFFF' stroke='%2305070A' stroke-width='7.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='61' y='41' width='7.5' height='12.5' rx='3.75' fill='%2305070A'/%3E%3Crect x='80' y='41' width='7.5' height='12.5' rx='3.75' fill='%2305070A'/%3E%3Cpath d='M68.5 59.5C71.2 63.2 77.3 63.2 80 59.5' stroke='%23050A' stroke-width='5.8' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
   />
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            ghstBlue: '#4279F5',
-            ghstNavy: '#111166',
-            ghstCarbon: '#11161D',
-          },
-          fontFamily: {
-            heading: ['Montserrat', 'sans-serif'],
-            sans: ['Inter', 'sans-serif'],
-          },
-          boxShadow: {
-            soft: '0 12px 32px -12px rgba(17, 17, 102, 0.12)',
-            card: '0 6px 24px -8px rgba(17, 22, 29, 0.08)',
+  <!-- Tipografías Montserrat (encabezados) e Inter (textos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ghstBlue: '#4279F5',
+              ghstNavy: '#111166',
+              ghstCarbon: '#11161D',
+            },
+            fontFamily: {
+              heading: ['Montserrat', 'sans-serif'],
+              sans: ['Inter', 'sans-serif'],
+            },
+            boxShadow: {
+              soft: '0 12px 32px -12px rgba(17, 17, 102, 0.12)',
+              card: '0 6px 24px -8px rgba(17, 22, 29, 0.08)',
+            },
           },
         },
-      },
-    };
-  </script>
+      };
+    </script>
 
-  <style>
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: #FFFFFF;
-      color: #11161D;
-    }
-    h1, h2, h3, h4, .font-heading {
-      font-family: 'Montserrat', sans-serif;
-    }
-    .photo-frame img {
-      transition: transform 0.35s ease, opacity 0.25s ease;
-    }
-    .photo-frame:hover img {
-      transform: scale(1.03);
-    }
-  </style>
-</head>
-<body class="bg-white text-ghstCarbon antialiased selection:bg-ghstBlue/15 selection:text-ghstNavy">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #FFFFFF;
+        color: #11161D;
+      }
+      h1, h2, h3, h4, .font-heading {
+        font-family: 'Montserrat', sans-serif;
+      }
+      .photo-frame img {
+        transition: transform 0.35s ease, opacity 0.25s ease;
+      }
+      .photo-frame:hover img {
+        transform: scale(1.03);
+      }
+    </style>
+  </head>
+  <body class="bg-white text-ghstCarbon antialiased selection:bg-ghstBlue/15 selection:text-ghstNavy">
 
-<!-- Encabezado limpio y responsivo -->
-<header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur border-b border-slate-100">
-  <div class="max-w-6xl mx-auto px-5 sm:px-8 h-18 sm:h-20 flex items-center justify-between py-3">
-    <!-- Identidad oficial GHST TECH + fix.ghst.tech -->
-    <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="fix.ghst.tech por GHST TECH">
-      <!-- Emblema oficial GHST TECH vectorial sobre fondo #4279F5 -->
-      <span
-              class="w-11 h-11 rounded-xl bg-ghstBlue flex items-center justify-center shadow-sm overflow-hidden group-hover:scale-105 transition-transform shrink-0"
-      >
+    <!-- Encabezado limpio y responsivo -->
+    <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur border-b border-slate-100">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 h-18 sm:h-20 flex items-center justify-between py-3">
+        <!-- Identidad oficial GHST TECH + fix.ghst.tech -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="fix.ghst.tech por GHST TECH">
+          <!-- Emblema oficial GHST TECH vectorial sobre fondo #4279F5 -->
+          <span
+            class="w-11 h-11 rounded-xl bg-ghstBlue flex items-center justify-center shadow-sm overflow-hidden group-hover:scale-105 transition-transform shrink-0"
+          >
             <svg class="w-9 h-9" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <!-- Silueta oficial GHST TECH: cúpula alta inclinada a la derecha, punta inferior izquierda pronunciada y base ondulada -->
               <path
-                      d="M68.2 12.2C44.8 12.2 35.4 28.4 35.4 51.6C35.4 67.8 27.6 79.6 10.6 85.4C19.8 92.4 30.8 92.8 39.2 88.2C45.2 85.0 51.6 90.4 47.2 103.6C58.8 104.2 68.4 97.6 75.6 90.4C80.8 85.2 86.2 86.2 90.4 92.8C99.6 86.2 103.2 66.8 103.2 48.2C103.2 26.8 90.4 12.2 68.2 12.2Z"
-                      fill="#FFFFFF"
-                      stroke="#05070A"
-                      stroke-width="7.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="miter"
-                      stroke-miterlimit="10"
+                d="M68.2 12.2C44.8 12.2 35.4 28.4 35.4 51.6C35.4 67.8 27.6 79.6 10.6 85.4C19.8 92.4 30.8 92.8 39.2 88.2C45.2 85.0 51.6 90.4 47.2 103.6C58.8 104.2 68.4 97.6 75.6 90.4C80.8 85.2 86.2 86.2 90.4 92.8C99.6 86.2 103.2 66.8 103.2 48.2C103.2 26.8 90.4 12.2 68.2 12.2Z"
+                fill="#FFFFFF"
+                stroke="#05070A"
+                stroke-width="7.4"
+                stroke-linecap="round"
+                stroke-linejoin="miter"
+                stroke-miterlimit="10"
               />
               <!-- Ojos compactos y sonrisa suave -->
               <rect x="61.2" y="41.4" width="8.2" height="11.4" rx="4.1" fill="#05070A" />
               <rect x="81.6" y="41.4" width="8.2" height="11.4" rx="4.1" fill="#05070A" />
               <path
-                      d="M69.8 58.6C71.5 62.6 78.9 62.6 80.6 58.6"
-                      stroke="#05070A"
-                      stroke-width="5.6"
-                      stroke-linecap="round"
+                d="M69.8 58.6C71.5 62.6 78.9 62.6 80.6 58.6"
+                stroke="#05070A"
+                stroke-width="5.6"
+                stroke-linecap="round"
               />
             </svg>
           </span>
-      <div class="flex flex-col leading-none">
+          <div class="flex flex-col leading-none">
             <span class="font-heading font-extrabold tracking-tight text-lg sm:text-xl text-ghstNavy">
               <span class="text-ghstBlue">fix</span>.gsth.tech
             </span>
-        <span class="text-[10px] font-semibold uppercase tracking-widest text-slate-400 mt-1">
+            <span class="text-[10px] font-semibold uppercase tracking-widest text-slate-400 mt-1">
               by GHST TECH
             </span>
-      </div>
-    </a>
-
-    <!-- Navegación de escritorio -->
-    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Navegación principal">
-      <a href="#servicios" class="hover:text-ghstNavy transition-colors py-2">Servicios PC</a>
-      <a href="#landing-pages" class="hover:text-ghstNavy transition-colors py-2">Landing Pages</a>
-      <a href="#como-funciona" class="hover:text-ghstNavy transition-colors py-2">Cómo Funciona</a>
-      <a href="#contacto" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-ghstBlue text-white font-semibold hover:bg-ghstNavy transition-colors shadow-sm">
-        Contacto
-      </a>
-    </nav>
-
-    <!-- Botón de menú móvil -->
-    <button
-            id="mobileMenuBtn"
-            type="button"
-            class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-ghstNavy hover:bg-slate-100 transition-colors"
-            aria-label="Abrir menú de navegación"
-            aria-expanded="false"
-            aria-controls="mobileMenu"
-    >
-      <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-      </svg>
-      <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-      </svg>
-    </button>
-  </div>
-
-  <!-- Menú desplegable móvil -->
-  <div id="mobileMenu" class="md:hidden hidden border-t border-slate-100 bg-white px-5 py-4 space-y-2">
-    <a href="#servicios" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-ghstCarbon hover:bg-slate-50">
-      Servicios PC
-    </a>
-    <a href="#landing-pages" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-ghstCarbon hover:bg-slate-50">
-      Landing Pages
-    </a>
-    <a href="#como-funciona" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-ghstCarbon hover:bg-slate-50">
-      Cómo Funciona
-    </a>
-    <a href="#contacto" class="mobile-nav-link block w-full text-center px-4 py-3 rounded-xl text-base font-semibold bg-ghstBlue text-white hover:bg-ghstNavy transition-colors">
-      Contacto por WhatsApp
-    </a>
-  </div>
-</header>
-
-<main>
-  <!-- Sección Hero de alto impacto -->
-  <section class="pt-14 pb-20 sm:pt-20 sm:pb-28 px-5 sm:px-8">
-    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-      <!-- Columna de propuesta de valor -->
-      <div class="lg:col-span-7 space-y-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ghstBlue/10 text-ghstNavy text-xs sm:text-sm font-semibold">
-          <span class="w-2 h-2 rounded-full bg-ghstBlue"></span>
-          <span> Soporte técnico en Machachi por <strong class="text-ghstBlue">GHST TECH</strong></span>
-        </div>
-
-        <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.12] tracking-tight text-ghstNavy">
-          Rendimiento y cuidado técnico para tu <span class="text-ghstBlue">PC o laptop</span>.
-        </h1>
-
-        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-          Mantenimiento preventivo, optimización de sistema, diagnóstico y mejoras de hardware con criterio profesional. Trabajamos mediante <strong class="font-semibold text-ghstCarbon">soporte remoto</strong>, <strong class="font-semibold text-ghstCarbon">retiro y entrega a domicilio</strong> o <strong class="font-semibold text-ghstCarbon">recepción coordinada previa cita</strong> en Machachi.
-        </p>
-
-        <!-- CTAs principales -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
-          <a
-                  href="#contacto"
-                  class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-ghstBlue text-white font-semibold text-base hover:bg-ghstNavy transition-colors shadow-soft"
-          >
-            Contactar ahora
-          </a>
-          <a
-                  href="#servicios"
-                  class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl border border-slate-200 text-ghstNavy font-semibold text-base hover:border-ghstBlue hover:text-ghstBlue transition-colors"
-          >
-            Ver catálogo de servicios
-          </a>
-        </div>
-
-        <!-- Aclaración operativa clara -->
-        <p class="text-xs sm:text-sm text-slate-500 pt-1 flex items-start gap-2">
-          <svg class="w-4 h-4 text-ghstBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
-          <span>Soporte remoto, retiro/entrega a domicilio y recepción previa cita.</span>
-        </p>
-      </div>
-
-      <!-- Columna visual con fotografía real y modalidades -->
-      <div class="lg:col-span-5 space-y-5">
-        <div class="photo-frame relative rounded-2xl overflow-hidden border border-slate-200/80 shadow-card bg-slate-900 aspect-[16/10]">
-          <img
-                  src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1000&q=80"
-                  alt="Procesador y placa base de computadora en revisión técnica de hardware"
-                  loading="eager"
-                  class="ghst-photo w-full h-full object-cover opacity-90"
-                  data-fallback-label="fix.ghst.tech · Hardware y Diagnóstico"
-          />
-          <div class="absolute inset-0 bg-gradient-to-t from-ghstCarbon/80 via-ghstCarbon/20 to-transparent flex items-end p-4 sm:p-5">
-            <div class="text-white">
-
-              <p class="font-heading font-bold text-sm sm:text-base mt-1.5">
-                Revisión de hardware y rendimiento
-              </p>
-            </div>
           </div>
-        </div>
+        </a>
 
-        <div class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-card space-y-5">
-          <div class="flex items-center justify-between border-b border-slate-100 pb-4">
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-wider text-ghstBlue">Modalidades de atención</p>
-              <h2 class="font-heading font-bold text-lg text-ghstNavy mt-0.5">Simple, claro y coordinado</h2>
+        <!-- Navegación de escritorio -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Navegación principal">
+          <a href="#servicios" class="hover:text-ghstNavy transition-colors py-2">Servicios PC</a>
+          <a href="#landing-pages" class="hover:text-ghstNavy transition-colors py-2">Landing Pages</a>
+          <a href="#como-funciona" class="hover:text-ghstNavy transition-colors py-2">Cómo Funciona</a>
+          <a href="#contacto" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-ghstBlue text-white font-semibold hover:bg-ghstNavy transition-colors shadow-sm">
+            Contacto
+          </a>
+        </nav>
+
+        <!-- Botón de menú móvil -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-ghstNavy hover:bg-slate-100 transition-colors"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menú desplegable móvil -->
+      <div id="mobileMenu" class="md:hidden hidden border-t border-slate-100 bg-white px-5 py-4 space-y-2">
+        <a href="#servicios" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-ghstCarbon hover:bg-slate-50">
+          Servicios PC
+        </a>
+        <a href="#landing-pages" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-ghstCarbon hover:bg-slate-50">
+          Landing Pages
+        </a>
+        <a href="#como-funciona" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-ghstCarbon hover:bg-slate-50">
+          Cómo Funciona
+        </a>
+        <a href="#contacto" class="mobile-nav-link block w-full text-center px-4 py-3 rounded-xl text-base font-semibold bg-ghstBlue text-white hover:bg-ghstNavy transition-colors">
+          Contacto por WhatsApp
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Sección Hero de alto impacto -->
+      <section class="pt-14 pb-20 sm:pt-20 sm:pb-28 px-5 sm:px-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Columna de propuesta de valor -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ghstBlue/10 text-ghstNavy text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-ghstBlue"></span>
+              <span> Soporte técnico en Machachi por <strong class="text-ghstBlue">GHST TECH</strong></span>
             </div>
-            <span class="px-3 py-1 rounded-lg bg-slate-100 text-ghstCarbon text-xs font-semibold">
+
+            <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.12] tracking-tight text-ghstNavy">
+              Rendimiento real y cuidado técnico para tu <span class="text-ghstBlue">PC o laptop</span>.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+              Mantenimiento preventivo, optimización de sistema, diagnóstico y mejoras de hardware con criterio profesional. Trabajamos mediante <strong class="font-semibold text-ghstCarbon">soporte remoto</strong>, <strong class="font-semibold text-ghstCarbon">retiro y entrega a domicilio</strong> o <strong class="font-semibold text-ghstCarbon">recepción coordinada previa cita</strong> en Machachi.
+            </p>
+
+            <!-- CTAs principales -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+              <a
+                href="#contacto"
+                class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-ghstBlue text-white font-semibold text-base hover:bg-ghstNavy transition-colors shadow-soft"
+              >
+                Contactar ahora
+              </a>
+              <a
+                href="#servicios"
+                class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl border border-slate-200 text-ghstNavy font-semibold text-base hover:border-ghstBlue hover:text-ghstBlue transition-colors"
+              >
+                Ver catálogo de servicios
+              </a>
+            </div>
+
+            <!-- Aclaración operativa clara -->
+            <p class="text-xs sm:text-sm text-slate-500 pt-1 flex items-start gap-2">
+              <svg class="w-4 h-4 text-ghstBlue shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span>Soporte remoto, retiro/entrega a domicilio y recepción previa cita.</span>
+            </p>
+          </div>
+
+          <!-- Columna visual con fotografía real y modalidades -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="photo-frame relative rounded-2xl overflow-hidden border border-slate-200/80 shadow-card bg-slate-900 aspect-[16/10]">
+              <img
+                src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1000&q=80"
+                alt="Procesador y placa base de computadora en revisión técnica de hardware"
+                loading="eager"
+                class="ghst-photo w-full h-full object-cover opacity-90"
+                data-fallback-label="fix.ghst.tech · Hardware y Diagnóstico"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-ghstCarbon/80 via-ghstCarbon/20 to-transparent flex items-end p-4 sm:p-5">
+                <div class="text-white">
+                  
+                  <p class="font-heading font-bold text-sm sm:text-base mt-1.5">
+                    Revisión de hardware y rendimiento
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-card space-y-5">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-ghstBlue">Modalidades de atención</p>
+                  <h2 class="font-heading font-bold text-lg text-ghstNavy mt-0.5">Simple, claro y coordinado</h2>
+                </div>
+                <span class="px-3 py-1 rounded-lg bg-slate-100 text-ghstCarbon text-xs font-semibold">
                   Machachi
                 </span>
-          </div>
+              </div>
 
-          <ul class="space-y-4 text-sm">
-            <li class="flex items-start gap-3.5">
+              <ul class="space-y-4 text-sm">
+                <li class="flex items-start gap-3.5">
                   <span class="w-9 h-9 rounded-xl bg-ghstBlue/10 text-ghstBlue flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
                   </span>
-              <div>
-                <p class="font-semibold text-ghstCarbon">Soporte Remoto</p>
-                <p class="text-slate-600 text-xs sm:text-sm mt-0.5">Ideal para ajustes de velocidad, limpieza de sistema y revisiones de software sin traslados.</p>
-              </div>
-            </li>
+                  <div>
+                    <p class="font-semibold text-ghstCarbon">Soporte Remoto</p>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-0.5">Ideal para ajustes de velocidad, limpieza de sistema y revisiones de software sin traslados.</p>
+                  </div>
+                </li>
 
-            <li class="flex items-start gap-3.5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-9 h-9 rounded-xl bg-ghstBlue/10 text-ghstBlue flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
                     </svg>
                   </span>
-              <div>
-                <p class="font-semibold text-ghstCarbon">Retiro y Entrega a Domicilio</p>
-                <p class="text-slate-600 text-xs sm:text-sm mt-0.5">Coordinamos el retiro de tu equipo cuando el trabajo requiere taller o intervención física.</p>
-              </div>
-            </li>
+                  <div>
+                    <p class="font-semibold text-ghstCarbon">Retiro y Entrega a Domicilio</p>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-0.5">Coordinamos el retiro de tu equipo cuando el trabajo requiere taller o intervención física.</p>
+                  </div>
+                </li>
 
-            <li class="flex items-start gap-3.5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-9 h-9 rounded-xl bg-ghstBlue/10 text-ghstBlue flex items-center justify-center shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                     </svg>
                   </span>
-              <div>
-                <p class="font-semibold text-ghstCarbon">Recepción Previa Cita en Machachi</p>
-                <p class="text-slate-600 text-xs sm:text-sm mt-0.5">Agenda día y hora por mensaje para entregar o recoger tu equipo con total puntualidad.</p>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Grilla de Servicios -->
-  <section id="servicios" class="py-20 sm:py-24 px-5 sm:px-8 bg-slate-50/70 border-y border-slate-100">
-    <div class="max-w-6xl mx-auto">
-      <div class="max-w-2xl mb-12 sm:mb-16 space-y-3">
-        <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-ghstBlue">Catálogo de Soporte Técnico</p>
-        <h2 class="font-heading font-bold text-2xl sm:text-4xl text-ghstNavy tracking-tight">
-          Soluciones claras para tu equipo
-        </h2>
-        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-          Cada servicio se adapta al estado real de tu PC o laptop. Selecciona la opción que necesites y arma tu mensaje de contacto .
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-        <!-- 1. Mantenimiento Preventivo -->
-        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-card flex flex-col justify-between hover:border-ghstBlue/50 transition-colors">
-          <div>
-            <div class="photo-frame h-48 sm:h-52 w-full bg-slate-900 overflow-hidden border-b border-slate-100">
-              <img
-                      src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80"
-                      alt="Gabinete de PC con ventiladores y refrigeración interna limpia"
-                      loading="lazy"
-                      class="ghst-photo w-full h-full object-cover"
-                      data-fallback-label="Mantenimiento Preventivo"
-              />
+                  <div>
+                    <p class="font-semibold text-ghstCarbon">Recepción Previa Cita en Machachi</p>
+                    <p class="text-slate-600 text-xs sm:text-sm mt-0.5">Agenda día y hora por mensaje para entregar o recoger tu equipo con total puntualidad.</p>
+                  </div>
+                </li>
+              </ul>
             </div>
-            <div class="p-6 space-y-3">
-              <div class="flex items-center gap-2.5">
+          </div>
+        </div>
+      </section>
+
+      <!-- Grilla de Servicios -->
+      <section id="servicios" class="py-20 sm:py-24 px-5 sm:px-8 bg-slate-50/70 border-y border-slate-100">
+        <div class="max-w-6xl mx-auto">
+          <div class="max-w-2xl mb-12 sm:mb-16 space-y-3">
+            <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-ghstBlue">Catálogo de Soporte Técnico</p>
+            <h2 class="font-heading font-bold text-2xl sm:text-4xl text-ghstNavy tracking-tight">
+              Soluciones claras para tu equipo
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Cada servicio se adapta al estado real de tu PC o laptop. Selecciona la opción que necesites y arma tu mensaje de contacto .
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <!-- 1. Mantenimiento Preventivo -->
+            <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-card flex flex-col justify-between hover:border-ghstBlue/50 transition-colors">
+              <div>
+                <div class="photo-frame h-48 sm:h-52 w-full bg-slate-900 overflow-hidden border-b border-slate-100">
+                  <img
+                    src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80"
+                    alt="Gabinete de PC con ventiladores y refrigeración interna limpia"
+                    loading="lazy"
+                    class="ghst-photo w-full h-full object-cover"
+                    data-fallback-label="Mantenimiento Preventivo"
+                  />
+                </div>
+                <div class="p-6 space-y-3">
+                  <div class="flex items-center gap-2.5">
                     <span class="w-9 h-9 rounded-xl bg-ghstBlue/10 text-ghstBlue flex items-center justify-center shrink-0">
                       <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
                       </svg>
                     </span>
-                <h3 class="font-heading font-bold text-lg text-ghstNavy">Mantenimiento Preventivo</h3>
+                    <h3 class="font-heading font-bold text-lg text-ghstNavy">Mantenimiento Preventivo</h3>
+                  </div>
+                  <p class="text-slate-600 text-sm leading-relaxed">
+                    Limpieza interna de polvo, ventiladores y disipadores junto con renovación de pasta térmica para controlar temperaturas, reducir ruido y prevenir apagones.
+                  </p>
+                </div>
               </div>
-              <p class="text-slate-600 text-sm leading-relaxed">
-                Limpieza interna de polvo, ventiladores y disipadores junto con renovación de pasta térmica para controlar temperaturas, reducir ruido y prevenir apagones.
-              </p>
-            </div>
-          </div>
-          <div class="px-6 py-4 bg-slate-50/70 border-t border-slate-100 flex items-center justify-end">
-            <button
-                    type="button"
-                    data-service="Mantenimiento Preventivo"
-                    class="select-service-btn text-sm font-semibold text-ghstBlue hover:text-ghstNavy transition-colors cursor-pointer"
-            >
-              Contactar →
-            </button>
-          </div>
-        </article>
+              <div class="px-6 py-4 bg-slate-50/70 border-t border-slate-100 flex items-center justify-end">
+                <button
+                  type="button"
+                  data-service="Mantenimiento Preventivo"
+                  class="select-service-btn text-sm font-semibold text-ghstBlue hover:text-ghstNavy transition-colors cursor-pointer"
+                >
+                  Seleccionar →
+                </button>
+              </div>
+            </article>
 
-        <!-- 2. Upgrades de Hardware -->
-        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-card flex flex-col justify-between hover:border-ghstBlue/50 transition-colors">
-          <div>
-            <div class="photo-frame h-48 sm:h-52 w-full bg-slate-900 overflow-hidden border-b border-slate-100">
-              <img
-                      src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=900&q=80"
-                      alt="Interior de laptop abierta mostrando placa base, circuitos, ventilador y ranuras de hardware"
-                      loading="lazy"
-                      class="ghst-photo w-full h-full object-cover"
-                      data-fallback-label="Upgrades de Hardware"
-              />
-            </div>
-            <div class="p-6 space-y-3">
-              <div class="flex items-center gap-2.5">
+            <!-- 2. Upgrades de Hardware -->
+            <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-card flex flex-col justify-between hover:border-ghstBlue/50 transition-colors">
+              <div>
+                <div class="photo-frame h-48 sm:h-52 w-full bg-slate-900 overflow-hidden border-b border-slate-100">
+                  <img
+                    src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=900&q=80"
+                    alt="Módulos de memoria RAM y componentes internos listos para actualización de hardware"
+                    loading="lazy"
+                    class="ghst-photo w-full h-full object-cover"
+                    data-fallback-label="Upgrades de Hardware"
+                  />
+                </div>
+                <div class="p-6 space-y-3">
+                  <div class="flex items-center gap-2.5">
                     <span class="w-9 h-9 rounded-xl bg-ghstBlue/10 text-ghstBlue flex items-center justify-center shrink-0">
                       <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
                       </svg>
                     </span>
-                <h3 class="font-heading font-bold text-lg text-ghstNavy">Upgrades de Hardware</h3>
+                    <h3 class="font-heading font-bold text-lg text-ghstNavy">Upgrades de Hardware</h3>
+                  </div>
+                  <p class="text-slate-600 text-sm leading-relaxed">
+                    Instalación de unidades SSD NVMe/SATA y ampliación de memoria RAM con migración segura de datos para acelerar el arranque y la multitarea diaria.
+                  </p>
+                </div>
               </div>
-              <p class="text-slate-600 text-sm leading-relaxed">
-                Ampliación de memoria RAM, incorporación de unidades SSD/NVMe con migración de sistema y revisión o armado limpio de equipos para trabajo o estudio.
-              </p>
-            </div>
-          </div>
-          <div class="px-6 py-4 bg-slate-50/70 border-t border-slate-100 flex items-center justify-end">
-            <button
-                    type="button"
-                    data-service="Upgrades de Hardware"
-                    class="select-service-btn text-sm font-semibold text-ghstBlue hover:text-ghstNavy transition-colors cursor-pointer"
-            >
-              Contactar →
-            </button>
-          </div>
-        </article>
+              <div class="px-6 py-4 bg-slate-50/70 border-t border-slate-100 flex items-center justify-end">
+                <button
+                  type="button"
+                  data-service="Upgrades de Hardware"
+                  class="select-service-btn text-sm font-semibold text-ghstBlue hover:text-ghstNavy transition-colors cursor-pointer"
+                >
+                  Seleccionar →
+                </button>
+              </div>
+            </article>
 
-        <!-- 3. Optimización de Software -->
-        <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-card flex flex-col justify-between hover:border-ghstBlue/50 transition-colors">
-          <div>
-            <div class="photo-frame h-48 sm:h-52 w-full bg-slate-900 overflow-hidden border-b border-slate-100">
-              <img
-                      src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80"
-                      alt="Laptop en revisión de sistema y ajuste de rendimiento de software"
-                      loading="lazy"
-                      class="ghst-photo w-full h-full object-cover"
-                      data-fallback-label="Optimización de Software"
-              />
-            </div>
-            <div class="p-6 space-y-3">
-              <div class="flex items-center gap-2.5">
+            <!-- 3. Optimización de Software -->
+            <article class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-card flex flex-col justify-between hover:border-ghstBlue/50 transition-colors">
+              <div>
+                <div class="photo-frame h-48 sm:h-52 w-full bg-slate-900 overflow-hidden border-b border-slate-100">
+                  <img
+                    src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80"
+                    alt="Laptop moderna optimizada sobre escritorio de trabajo limpio"
+                    loading="lazy"
+                    class="ghst-photo w-full h-full object-cover"
+                    data-fallback-label="Optimización de Software"
+                  />
+                </div>
+                <div class="p-6 space-y-3">
+                  <div class="flex items-center gap-2.5">
                     <span class="w-9 h-9 rounded-xl bg-ghstBlue/10 text-ghstBlue flex items-center justify-center shrink-0">
                       <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
                       </svg>
                     </span>
-                <h3 class="font-heading font-bold text-lg text-ghstNavy">Optimización de Software</h3>
+                    <h3 class="font-heading font-bold text-lg text-ghstNavy">Optimización de Software</h3>
+                  </div>
+                  <p class="text-slate-600 text-sm leading-relaxed">
+                    Depuración de programas innecesarios, ajuste de servicios en segundo plano, actualización de controladores y configuración estable del sistema operativo.
+                  </p>
+                </div>
               </div>
-              <p class="text-slate-600 text-sm leading-relaxed">
-                Mejora de tiempos de arranque, limpieza de procesos innecesarios, diagnóstico de fallas, actualización de controladores e instalación limpia de sistema.
-              </p>
-            </div>
-          </div>
-          <div class="px-6 py-4 bg-slate-50/70 border-t border-slate-100 flex items-center justify-end">
-            <button
-                    type="button"
-                    data-service="Optimización de Software"
-                    class="select-service-btn text-sm font-semibold text-ghstBlue hover:text-ghstNavy transition-colors cursor-pointer"
-            >
-              Contactar →
-            </button>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Bloque destacado independiente: Landing Pages para Negocios -->
-  <section id="landing-pages" class="py-16 sm:py-20 px-5 sm:px-8 bg-white">
-    <div class="max-w-6xl mx-auto">
-      <div class="rounded-3xl bg-ghstNavy text-white p-7 sm:p-10 lg:p-12 shadow-soft border border-ghstBlue/30 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-        <div class="lg:col-span-7 space-y-5">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-ghstBlue/20 border border-ghstBlue/40 text-xs sm:text-sm font-semibold text-white">
-            <span class="w-2 h-2 rounded-full bg-ghstBlue"></span>
-            Web para tu negocio
-          </div>
-
-          <div class="space-y-2.5">
-            <h2 class="font-heading font-extrabold text-2xl sm:text-4xl tracking-tight text-white">
-              Landing Pages para Negocios
-            </h2>
-            <p class="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl">
-              Páginas web rápidas y claras para emprendimientos, marcas y comercios locales, diseñadas para convertir visitas en consultas directas por WhatsApp.
-            </p>
-          </div>
-
-          <!-- Desglose modular: Landing Express y Landing Completa -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1 text-xs sm:text-sm">
-            <div class="rounded-2xl bg-ghstCarbon/60 border border-white/15 p-4 space-y-1.5">
-              <div class="flex items-center justify-between">
-                <p class="font-heading font-bold text-white">Landing Express</p>
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-ghstBlue/30 text-white">Esencial</span>
+              <div class="px-6 py-4 bg-slate-50/70 border-t border-slate-100 flex items-center justify-end">
+                <button
+                  type="button"
+                  data-service="Optimización de Software"
+                  class="select-service-btn text-sm font-semibold text-ghstBlue hover:text-ghstNavy transition-colors cursor-pointer"
+                >
+                  Seleccionar →
+                </button>
               </div>
-              <p class="text-slate-300 leading-relaxed">
-                Página única mobile-first con propuesta clara, servicios clave y botón directo a tu WhatsApp.
-              </p>
-            </div>
-            <div class="rounded-2xl bg-ghstCarbon/60 border border-ghstBlue/45 p-4 space-y-1.5">
-              <div class="flex items-center justify-between">
-                <p class="font-heading font-bold text-white">Landing Completa</p>
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-ghstBlue text-white">A medida</span>
-              </div>
-              <p class="text-slate-300 leading-relaxed">
-                Catálogo detallado, galería visual, preguntas frecuentes, proceso de atención y formulario de contacto interactivo.
-              </p>
-            </div>
+            </article>
           </div>
+        </div>
+      </section>
 
-          <!-- Condiciones de dominio y 7 días de ajustes iniciales -->
-          <p class="text-xs text-slate-300 leading-relaxed border-l-2 border-ghstBlue pl-3.5">
-            <strong class="text-white font-semibold">Condiciones:</strong> La adquisición del dominio corre a cargo del cliente y queda registrado a su nombre. Incluye entrega inicial y <strong class="text-white font-semibold">7 días de ajustes iniciales</strong> tras publicar; cambios posteriores se cotizan aparte.
-          </p>
+      <!-- Bloque destacado independiente: Landing Pages y Soluciones Digitales -->
+      <section id="landing-pages" class="py-16 sm:py-20 px-5 sm:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+          <div class="rounded-3xl bg-ghstNavy text-white p-7 sm:p-10 lg:p-12 shadow-soft border border-ghstBlue/30 space-y-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              <div class="lg:col-span-7 space-y-5">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-ghstBlue/20 border border-ghstBlue/40 text-xs sm:text-sm font-semibold text-white">
+                  <span class="w-2 h-2 rounded-full bg-ghstBlue"></span>
+                  Web y herramientas para tu negocio
+                </div>
 
-          <div class="pt-1">
-            <button
+                <div class="space-y-2.5">
+                  <h2 class="font-heading font-extrabold text-2xl sm:text-4xl tracking-tight text-white">
+                    Landing Pages y Herramientas Digitales
+                  </h2>
+                  <p class="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl">
+                    Soluciones web rápidas y prácticas para emprendimientos, profesionales y comercios locales, diseñadas para compartir fácil y convertir visitas en consultas directas por WhatsApp.
+                  </p>
+                </div>
+
+                <!-- Desglose modular: Landing Express y Landing Completa -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1 text-xs sm:text-sm">
+                  <div class="rounded-2xl bg-ghstCarbon/60 border border-white/15 p-4 space-y-2 flex flex-col justify-between">
+                    <div class="space-y-1.5">
+                      <div class="flex items-center justify-between">
+                        <p class="font-heading font-bold text-white">Landing Express</p>
+                        <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-ghstBlue/30 text-white">Esencial</span>
+                      </div>
+                      <p class="text-slate-300 leading-relaxed">
+                        Página única mobile-first con propuesta clara, servicios clave y botón directo a tu WhatsApp.
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      data-service="Landing Page Express"
+                      class="select-service-btn text-left text-xs font-semibold text-ghstBlue hover:text-white transition-colors pt-1 cursor-pointer"
+                    >
+                      Solicitar Landing Express →
+                    </button>
+                  </div>
+
+                  <div class="rounded-2xl bg-ghstCarbon/60 border border-ghstBlue/45 p-4 space-y-2 flex flex-col justify-between">
+                    <div class="space-y-1.5">
+                      <div class="flex items-center justify-between">
+                        <p class="font-heading font-bold text-white">Landing Completa</p>
+                        <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-ghstBlue text-white">A medida</span>
+                      </div>
+                      <p class="text-slate-300 leading-relaxed">
+                        Catálogo detallado, galería visual, preguntas frecuentes, proceso de atención y formulario de contacto interactivo.
+                      </p>
+                    </div>
+                    <button
+                      type="button"
+                      data-service="Landing Page Completa"
+                      class="select-service-btn text-left text-xs font-semibold text-ghstBlue hover:text-white transition-colors pt-1 cursor-pointer"
+                    >
+                      Solicitar Landing Completa →
+                    </button>
+                  </div>
+
+                  <!-- Tarjetas Digitales -->
+                  <div class="rounded-2xl bg-ghstCarbon/60 border border-white/15 p-4 space-y-2 flex flex-col justify-between">
+                    <div class="space-y-1.5">
+                      <div class="flex items-center justify-between">
+                        <p class="font-heading font-bold text-white">Tarjetas Digitales</p>
+                        <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/10 text-slate-200">vCard + QR</span>
+                      </div>
+                      <p class="text-slate-300 leading-relaxed">
+                        Tu contacto guardable en 1 clic (`.vcf`), WhatsApp directo, servicios y modo claro/oscuro en un enlace o QR.
+                      </p>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 pt-1">
+                      <button
+                        type="button"
+                        data-service="Tarjeta de Presentación Digital"
+                        class="select-service-btn text-xs font-semibold text-ghstBlue hover:text-white transition-colors cursor-pointer"
+                      >
+                        Solicitar tarjeta →
+                      </button>
+                      <a
+                        href="https://fix.ghst.tech/tarjeta.html"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-xs font-medium text-slate-300 hover:text-white underline underline-offset-2"
+                      >
+                        Ver demo ↗
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Enlaces Acortados -->
+                  <div class="rounded-2xl bg-ghstCarbon/60 border border-white/15 p-4 space-y-2 flex flex-col justify-between">
+                    <div class="space-y-1.5">
+                      <div class="flex items-center justify-between">
+                        <p class="font-heading font-bold text-white">Enlaces Acortados</p>
+                        <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/10 text-slate-200">shrt.ghst.tech</span>
+                      </div>
+                      <p class="text-slate-300 leading-relaxed">
+                        Links cortos, limpios y fáciles de recordar para compartir tus redes, catálogos o WhatsApp en bio y QR.
+                      </p>
+                    </div>
+                    <div class="flex items-center justify-between gap-2 pt-1">
+                      <button
+                        type="button"
+                        data-service="Enlaces Acortados (shrt.ghst.tech)"
+                        class="select-service-btn text-xs font-semibold text-ghstBlue hover:text-white transition-colors cursor-pointer"
+                      >
+                        Solicitar enlace →
+                      </button>
+                      <a
+                        href="https://shrt.ghst.tech"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-xs font-medium text-slate-300 hover:text-white underline underline-offset-2"
+                      >
+                        Abrir app ↗
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Condiciones de dominio y 7 días de ajustes iniciales -->
+                <p class="text-xs text-slate-300 leading-relaxed border-l-2 border-ghstBlue pl-3.5">
+                  <strong class="text-white font-semibold">Condiciones Landing Pages:</strong> La adquisición del dominio corre a cargo del cliente y queda registrado a su nombre. Incluye entrega inicial y <strong class="text-white font-semibold">7 días de ajustes iniciales</strong> tras publicar; cambios posteriores se cotizan aparte.
+                </p>
+
+                <div class="pt-1 flex flex-wrap items-center gap-3">
+                  <button
                     type="button"
                     data-service="Landing Page Express"
                     class="select-service-btn inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-ghstBlue text-white font-semibold text-sm sm:text-base hover:bg-white hover:text-ghstNavy transition-colors cursor-pointer shadow-sm"
-            >
-              Contactar por mi Landing Page →
-            </button>
-          </div>
-        </div>
+                  >
+                    Contactar por proyecto web →
+                  </button>
+                </div>
+              </div>
 
-        <div class="lg:col-span-5">
-          <div class="photo-frame rounded-2xl overflow-hidden border border-white/15 bg-ghstCarbon aspect-[16/10]">
-            <img
+              <div class="lg:col-span-5">
+                <div class="photo-frame rounded-2xl overflow-hidden border border-white/15 bg-ghstCarbon aspect-[16/10]">
+                  <img
                     src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1000&q=80"
                     alt="Laptop mostrando una página web moderna sin métricas"
                     loading="lazy"
                     class="ghst-photo w-full h-full object-cover"
-                    data-fallback-label="Landing Pages para Negocios"
-            />
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sección Paso a Paso: Cómo Funciona -->
-  <section id="como-funciona" class="py-20 sm:py-24 px-5 sm:px-8">
-    <div class="max-w-6xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end mb-12 sm:mb-16">
-        <div class="lg:col-span-7 space-y-3">
-          <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-ghstBlue">Cómo Funciona</p>
-          <h2 class="font-heading font-bold text-2xl sm:text-4xl text-ghstNavy tracking-tight">
-            Un flujo claro según lo que necesites
-          </h2>
-          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-            Cada servicio tiene su propia forma de trabajo para que sepas exactamente cómo avanzamos desde el primer mensaje.
-          </p>
-        </div>
-        <div class="lg:col-span-5">
-          <div class="photo-frame rounded-2xl overflow-hidden border border-slate-200/80 shadow-card bg-slate-900 aspect-[16/9]">
-            <img
-                    src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&q=80"
-                    alt="Lista de pasos y planificación ordenada en cuaderno sobre escritorio"
-                    loading="lazy"
-                    class="ghst-photo w-full h-full object-cover"
-                    data-fallback-label="Coordinación y Paso a Paso"
-            />
-          </div>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
-        <!-- Flujo 1: Soporte Técnico PC / Laptop -->
-        <div class="rounded-2xl border border-slate-200/80 bg-white p-6 sm:p-8 shadow-card space-y-6">
-          <div class="flex items-center justify-between gap-3 border-b border-slate-100 pb-4">
-            <div>
-              <h3 class="font-heading font-bold text-xl text-ghstNavy mt-0.5">Soporte Técnico PC y Laptop</h3>
+                    data-fallback-label="Landing Pages y Herramientas Digitales"
+                  />
+                </div>
+              </div>
             </div>
-            <span class="px-3 py-1 rounded-full bg-ghstBlue/10 text-ghstBlue text-xs font-semibold shrink-0">
+          </div>
+        </div>
+      </section>
+
+      <!-- Sección Paso a Paso: Cómo Funciona -->
+      <section id="como-funciona" class="py-20 sm:py-24 px-5 sm:px-8">
+        <div class="max-w-6xl mx-auto">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-end mb-12 sm:mb-16">
+            <div class="lg:col-span-7 space-y-3">
+              <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-ghstBlue">Cómo Funciona</p>
+              <h2 class="font-heading font-bold text-2xl sm:text-4xl text-ghstNavy tracking-tight">
+                Un flujo claro según lo que necesites
+              </h2>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Cada línea tiene su propia forma de trabajo para que sepas exactamente cómo avanzamos desde el primer mensaje.
+              </p>
+            </div>
+            <div class="lg:col-span-5">
+              <div class="photo-frame rounded-2xl overflow-hidden border border-slate-200/80 shadow-card bg-slate-900 aspect-[16/9]">
+                <img
+                  src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&q=80"
+                  alt="Lista de pasos y planificación ordenada en cuaderno sobre escritorio"
+                  loading="lazy"
+                  class="ghst-photo w-full h-full object-cover"
+                  data-fallback-label="Coordinación y Paso a Paso"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+            <!-- Flujo 1: Soporte Técnico PC / Laptop -->
+            <div class="rounded-2xl border border-slate-200/80 bg-white p-6 sm:p-8 shadow-card space-y-6">
+              <div class="flex items-center justify-between gap-3 border-b border-slate-100 pb-4">
+                <div>
+                  <h3 class="font-heading font-bold text-xl text-ghstNavy mt-0.5">Soporte Técnico PC y Laptop</h3>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-ghstBlue/10 text-ghstBlue text-xs font-semibold shrink-0">
                   Equipo físico / remoto
                 </span>
-          </div>
+              </div>
 
-          <ol class="space-y-5">
-            <li class="flex items-start gap-3.5">
+              <ol class="space-y-5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-8 h-8 rounded-xl bg-ghstNavy text-white font-heading font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     01
                   </span>
-              <div>
-                <h4 class="font-heading font-bold text-base text-ghstNavy">Diagnóstico inicial</h4>
-                <p class="text-slate-600 text-sm leading-relaxed mt-1">
-                  Nos cuentas qué ocurre con tu PC o laptop (temperatura, lentitud, cambio de SSD/RAM) y definimos si se resuelve en remoto o requiere revisión física.
-                </p>
-              </div>
-            </li>
+                  <div>
+                    <h4 class="font-heading font-bold text-base text-ghstNavy">Diagnóstico inicial</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-1">
+                      Nos cuentas qué ocurre con tu PC o laptop (temperatura, lentitud, cambio de SSD/RAM) y definimos si se resuelve en remoto o requiere revisión física.
+                    </p>
+                  </div>
+                </li>
 
-            <li class="flex items-start gap-3.5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-8 h-8 rounded-xl bg-ghstNavy text-white font-heading font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     02
                   </span>
-              <div>
-                <h4 class="font-heading font-bold text-base text-ghstNavy">Sesión remota, retiro o cita en Machachi</h4>
-                <p class="text-slate-600 text-sm leading-relaxed mt-1">
-                  Coordinamos la conexión remota o agendamos el retiro/recepción previa cita dentro del horario de atención para realizar el mantenimiento o upgrade.
-                </p>
-              </div>
-            </li>
+                  <div>
+                    <h4 class="font-heading font-bold text-base text-ghstNavy">Sesión remota, retiro o cita en Machachi</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-1">
+                      Coordinamos la conexión remota o agendamos el retiro/recepción previa cita dentro del horario de atención para realizar el mantenimiento o upgrade.
+                    </p>
+                  </div>
+                </li>
 
-            <li class="flex items-start gap-3.5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-8 h-8 rounded-xl bg-ghstNavy text-white font-heading font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     03
                   </span>
-              <div>
-                <h4 class="font-heading font-bold text-base text-ghstNavy">Pruebas y entrega lista para usar</h4>
-                <p class="text-slate-600 text-sm leading-relaxed mt-1">
-                  Verificamos temperaturas, arranque y estabilidad antes de entregarte el equipo operativo y con recomendaciones claras de cuidado.
-                </p>
-              </div>
-            </li>
-          </ol>
-        </div>
-
-        <!-- Flujo 2: Landing Pages para Negocios -->
-        <div class="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-6 sm:p-8 shadow-card space-y-6">
-          <div class="flex items-center justify-between gap-3 border-b border-slate-200/70 pb-4">
-            <div>
-              <h3 class="font-heading font-bold text-xl text-ghstNavy mt-0.5">Landing Pages para Negocios</h3>
+                  <div>
+                    <h4 class="font-heading font-bold text-base text-ghstNavy">Pruebas y entrega lista para usar</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-1">
+                      Verificamos temperaturas, arranque y estabilidad antes de entregarte el equipo operativo y con recomendaciones claras de cuidado.
+                    </p>
+                  </div>
+                </li>
+              </ol>
             </div>
-            <span class="px-3 py-1 rounded-full bg-ghstBlue/10 text-ghstBlue text-xs font-semibold shrink-0">
+
+            <!-- Flujo 2: Landing Pages para Negocios -->
+            <div class="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-6 sm:p-8 shadow-card space-y-6">
+              <div class="flex items-center justify-between gap-3 border-b border-slate-200/70 pb-4">
+                <div>
+                  <h3 class="font-heading font-bold text-xl text-ghstNavy mt-0.5">Landing Pages para Negocios</h3>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-ghstBlue/10 text-ghstBlue text-xs font-semibold shrink-0">
                   Proyecto web
                 </span>
-          </div>
+              </div>
 
-          <ol class="space-y-5">
-            <li class="flex items-start gap-3.5">
+              <ol class="space-y-5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-8 h-8 rounded-xl bg-ghstBlue text-white font-heading font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     01
                   </span>
-              <div>
-                <h4 class="font-heading font-bold text-base text-ghstNavy">Definición de enfoque y contenido</h4>
-                <p class="text-slate-600 text-sm leading-relaxed mt-1">
-                  Elegimos entre Landing Express o Completa y recopilamos la información clave de tu negocio: oferta, servicios, fotos y WhatsApp de contacto.
-                </p>
-              </div>
-            </li>
+                  <div>
+                    <h4 class="font-heading font-bold text-base text-ghstNavy">Definición de enfoque y contenido</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-1">
+                      Elegimos entre Landing Express o Completa y recopilamos la información clave de tu negocio: oferta, servicios, fotos y WhatsApp de contacto.
+                    </p>
+                  </div>
+                </li>
 
-            <li class="flex items-start gap-3.5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-8 h-8 rounded-xl bg-ghstBlue text-white font-heading font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     02
                   </span>
-              <div>
-                <h4 class="font-heading font-bold text-base text-ghstNavy">Diseño, estructura y revisión previa</h4>
-                <p class="text-slate-600 text-sm leading-relaxed mt-1">
-                  Construimos la página optimizada para celular y escritorio, y te compartimos una vista previa para validar textos y presentación antes de publicar.
-                </p>
-              </div>
-            </li>
+                  <div>
+                    <h4 class="font-heading font-bold text-base text-ghstNavy">Diseño, estructura y revisión previa</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-1">
+                      Construimos la página optimizada para celular y escritorio, y te compartimos una vista previa para validar textos y presentación antes de publicar.
+                    </p>
+                  </div>
+                </li>
 
-            <li class="flex items-start gap-3.5">
+                <li class="flex items-start gap-3.5">
                   <span class="w-8 h-8 rounded-xl bg-ghstBlue text-white font-heading font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
                     03
                   </span>
-              <div>
-                <h4 class="font-heading font-bold text-base text-ghstNavy">Publicación y 7 días de ajustes iniciales</h4>
-                <p class="text-slate-600 text-sm leading-relaxed mt-1">
-                  Conectamos la página con tu dominio (adquirido a cargo del cliente) e incluimos 7 días de ajustes iniciales tras el lanzamiento.
-                </p>
-              </div>
-            </li>
-          </ol>
+                  <div>
+                    <h4 class="font-heading font-bold text-base text-ghstNavy">Publicación y 7 días de ajustes iniciales</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mt-1">
+                      Conectamos la página con tu dominio (adquirido a cargo del cliente) e incluimos 7 días de ajustes iniciales tras el lanzamiento.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
-  </section>
+      </section>
 
-  <!-- Sección final: Contacto Rápido -->
-  <section id="contacto" class="py-20 sm:py-24 px-5 sm:px-8 bg-slate-50/70 border-t border-slate-100">
-    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-      <!-- Columna izquierda: información oficial de contacto y QR estático -->
-      <div class="lg:col-span-5 space-y-6">
-        <div class="space-y-3">
-          <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-ghstBlue">Contacto · GHST TECH</p>
-          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-ghstNavy tracking-tight">
-            Escríbenos por WhatsApp
-          </h2>
-        </div>
-
-        <div class="rounded-2xl bg-white border border-slate-200/80 p-6 sm:p-7 space-y-5 shadow-card">
-          <div class="flex flex-col items-center text-center gap-4">
-            <!-- Imagen QR estática centrada sin enlaces ni etiquetas adicionales -->
-            <div
-                    id="qrCodeContainer"
-                    class="relative w-32 h-32 sm:w-36 sm:h-36 rounded-2xl border border-slate-200/90 bg-white p-2 flex items-center justify-center overflow-hidden shrink-0 select-none"
-                    style="pointer-events: none;"
-            >
-              <img
-                      id="trackingQrImg"
-                      src="qr_whatsapp.png"
-                      alt="Código QR de WhatsApp GHST TECH"
-                      class="w-full h-full object-contain select-none"
-                      style="pointer-events: none;"
-              />
+      <!-- Sección final: Contacto Rápido -->
+      <section id="contacto" class="py-20 sm:py-24 px-5 sm:px-8 bg-slate-50/70 border-t border-slate-100">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <!-- Columna izquierda: información oficial de contacto y QR estático -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="space-y-3">
+              <p class="text-xs sm:text-sm font-bold uppercase tracking-wider text-ghstBlue">Contacto · GHST TECH</p>
+              <h2 class="font-heading font-bold text-2xl sm:text-3xl text-ghstNavy tracking-tight">
+                Escríbenos por WhatsApp
+              </h2>
             </div>
 
-            <!-- Número interactivo debajo del QR -->
-            <div class="flex flex-col items-center space-y-1">
-              <button
-                      id="copyPhoneBtn"
-                      type="button"
-                      class="group inline-flex items-center gap-2.5 rounded-xl bg-slate-50 hover:bg-ghstBlue/10 border border-slate-200/80 hover:border-ghstBlue/40 px-4 py-2 font-heading font-bold text-lg text-ghstNavy hover:text-ghstBlue transition-colors cursor-pointer"
-                      title="Haz clic para copiar 0992357521"
-              >
-                <span>0992357521</span>
-                <svg class="w-4 h-4 text-slate-400 group-hover:text-ghstBlue transition-colors shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                </svg>
-              </button>
+            <div class="rounded-2xl bg-white border border-slate-200/80 p-6 sm:p-7 space-y-5 shadow-card">
+              <div class="flex flex-col items-center text-center gap-4">
+                <!-- Imagen QR estática centrada sin enlaces ni etiquetas adicionales -->
+                <div
+                  id="qrCodeContainer"
+                  class="relative w-32 h-32 sm:w-36 sm:h-36 rounded-2xl border border-slate-200/90 bg-white p-2 flex items-center justify-center overflow-hidden shrink-0 select-none"
+                  style="pointer-events: none;"
+                >
+                  <img
+                    id="trackingQrImg"
+                    src="qr_whatsapp.png"
+                    alt="Código QR de WhatsApp GHST TECH"
+                    class="w-full h-full object-contain select-none"
+                    style="pointer-events: none;"
+                  />
+                </div>
 
-              <div id="phoneActionBar" class="hidden items-center justify-center gap-2 pt-1.5">
+                <!-- Número interactivo debajo del QR -->
+                <div class="flex flex-col items-center space-y-1">
+                  <button
+                    id="copyPhoneBtn"
+                    type="button"
+                    class="group inline-flex items-center gap-2.5 rounded-xl bg-slate-50 hover:bg-ghstBlue/10 border border-slate-200/80 hover:border-ghstBlue/40 px-4 py-2 font-heading font-bold text-lg text-ghstNavy hover:text-ghstBlue transition-colors cursor-pointer"
+                    title="Haz clic para copiar 0992357521"
+                  >
+                    <span>0992357521</span>
+                    <svg class="w-4 h-4 text-slate-400 group-hover:text-ghstBlue transition-colors shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                    </svg>
+                  </button>
+
+                  <div id="phoneActionBar" class="hidden items-center justify-center gap-2 pt-1.5">
                     <span id="phoneCopiedBadge" class="inline-flex items-center px-2.5 py-1 rounded-full bg-ghstBlue/10 text-ghstNavy text-xs font-semibold">
                       Número copiado
                     </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="border-t border-slate-100 pt-4 text-center">
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Horario de atención</p>
+                <p class="mt-1 text-sm font-semibold text-ghstCarbon">Lun - Vie · 09hs a 17hs</p>
               </div>
             </div>
           </div>
 
-          <div class="border-t border-slate-100 pt-4 text-center">
-            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Horario de atención</p>
-            <p class="mt-1 text-sm font-semibold text-ghstCarbon">Lun - Vie · 09hs a 17hs</p>
+          <!-- Columna derecha: formulario interactivo -->
+          <div class="lg:col-span-7">
+            <form id="quoteForm" class="rounded-2xl bg-white border border-slate-200/80 p-6 sm:p-8 shadow-card space-y-5" novalidate>
+              <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                <div>
+                  <h3 class="font-heading font-bold text-lg text-ghstNavy">Detalles de tu solicitud</h3>
+                  <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Completa los datos de tu solicitud para armar un mensaje directo a GHST TECH.</p>
+                </div>
+              
+              </div>
+
+              <div>
+                <label for="clientName" class="block text-sm font-semibold text-ghstNavy mb-1.5">
+                  Tu nombre
+                </label>
+                <input
+                  id="clientName"
+                  name="clientName"
+                  type="text"
+                  placeholder="Ej. Andrés Salazar"
+                  class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon placeholder:text-slate-400 focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="serviceType" class="block text-sm font-semibold text-ghstNavy mb-1.5">
+                    Servicio requerido
+                  </label>
+                  <select
+                    id="serviceType"
+                    name="serviceType"
+                    class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon bg-white focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition"
+                  >
+                    <option value="">Selecciona un servicio</option>
+                    <option value="Mantenimiento Preventivo">Mantenimiento Preventivo</option>
+                    <option value="Upgrades de Hardware">Upgrades de Hardware</option>
+                    <option value="Optimización de Software">Optimización de Software</option>
+                    <option value="Landing Page Express">Landing Page Express</option>
+                    <option value="Landing Page Completa">Landing Page Completa</option>
+                    <option value="Tarjeta de Presentación Digital">Tarjeta de Presentación Digital</option>
+                    <option value="Enlaces Acortados (shrt.ghst.tech)">Enlaces Acortados (shrt.ghst.tech)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="modalityType" class="block text-sm font-semibold text-ghstNavy mb-1.5">
+                    Modalidad preferida
+                  </label>
+                  <select
+                    id="modalityType"
+                    name="modalityType"
+                    class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon bg-white focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition"
+                  >
+                    <option value="">Selecciona una modalidad</option>
+                    <option value="Soporte remoto">Soporte remoto</option>
+                    <option value="Retiro y entrega a domicilio">Retiro y entrega a domicilio</option>
+                    <option value="Previa cita (Machachi)">Previa cita (Machachi)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="issueDetail" class="block text-sm font-semibold text-ghstNavy mb-1.5">
+                  ¿Qué falla, mejora o proyecto necesitas?
+                </label>
+                <textarea
+                  id="issueDetail"
+                  name="issueDetail"
+                  rows="3"
+                  placeholder="Cuéntanos brevemente si se calienta, está lenta, necesita un SSD/RAM o qué tipo de negocio quieres presentar en tu landing page..."
+                  class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon placeholder:text-slate-400 focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition resize-y"
+                ></textarea>
+              </div>
+
+              <!-- Estado / notificación no intrusiva -->
+              <div id="feedbackBanner" class="hidden rounded-xl px-4 py-3 text-sm font-medium bg-ghstBlue/10 text-ghstNavy" role="status"></div>
+
+              <!-- Acciones del formulario -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+                <a
+                  id="whatsappSendLink"
+                  href="https://wa.me/593992357521"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-ghstBlue text-white font-semibold text-base hover:bg-ghstNavy transition-colors shadow-soft"
+                >
+                  <span>Enviar mensaje</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </a>
+
+                <button
+                  id="resetQuoteBtn"
+                  type="button"
+                  class="px-5 py-3.5 rounded-xl border border-slate-200 text-slate-600 font-semibold text-sm hover:border-ghstNavy hover:text-ghstNavy transition-colors cursor-pointer"
+                >
+                  Limpiar
+                </button>
+              </div>
+            </form>
           </div>
         </div>
-      </div>
+      </section>
+    </main>
 
-      <!-- Columna derecha: formulario interactivo -->
-      <div class="lg:col-span-7">
-        <form id="quoteForm" class="rounded-2xl bg-white border border-slate-200/80 p-6 sm:p-8 shadow-card space-y-5" novalidate>
-          <div class="flex items-center justify-between border-b border-slate-100 pb-4">
-            <div>
-              <h3 class="font-heading font-bold text-lg text-ghstNavy">Detalles de tu solicitud</h3>
-              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Completa los datos de tu solicitud para armar un mensaje directo a GHST TECH.</p>
-            </div>
-
-          </div>
-
-          <div>
-            <label for="clientName" class="block text-sm font-semibold text-ghstNavy mb-1.5">
-              Tu nombre
-            </label>
-            <input
-                    id="clientName"
-                    name="clientName"
-                    type="text"
-                    placeholder="Ej. Andrés Salazar"
-                    class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon placeholder:text-slate-400 focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition"
-            />
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div>
-              <label for="serviceType" class="block text-sm font-semibold text-ghstNavy mb-1.5">
-                Servicio requerido
-              </label>
-              <select
-                      id="serviceType"
-                      name="serviceType"
-                      class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon bg-white focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition"
-              >
-                <option value="">Selecciona un servicio</option>
-                <option value="Mantenimiento Preventivo">Mantenimiento Preventivo</option>
-                <option value="Upgrades de Hardware">Upgrades de Hardware</option>
-                <option value="Optimización de Software">Optimización de Software</option>
-                <option value="Landing Page Express">Landing Page Express</option>
-                <option value="Landing Page Completa">Landing Page Completa</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="modalityType" class="block text-sm font-semibold text-ghstNavy mb-1.5">
-                Modalidad preferida
-              </label>
-              <select
-                      id="modalityType"
-                      name="modalityType"
-                      class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon bg-white focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition"
-              >
-                <option value="">Selecciona una modalidad</option>
-                <option value="Soporte remoto">Soporte remoto</option>
-                <option value="Retiro y entrega a domicilio">Retiro y entrega a domicilio</option>
-                <option value="Previa cita (Machachi)">Previa cita (Machachi)</option>
-              </select>
-            </div>
-          </div>
-
-          <div>
-            <label for="issueDetail" class="block text-sm font-semibold text-ghstNavy mb-1.5">
-              ¿Qué falla, mejora o proyecto necesitas?
-            </label>
-            <textarea
-                    id="issueDetail"
-                    name="issueDetail"
-                    rows="3"
-                    placeholder="Cuéntanos brevemente si se calienta, está lenta, necesita un SSD/RAM o qué tipo de negocio quieres presentar en tu landing page..."
-                    class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm text-ghstCarbon placeholder:text-slate-400 focus:outline-none focus:border-ghstBlue focus:ring-2 focus:ring-ghstBlue/20 transition resize-y"
-            ></textarea>
-          </div>
-
-          <!-- Estado / notificación no intrusiva -->
-          <div id="feedbackBanner" class="hidden rounded-xl px-4 py-3 text-sm font-medium bg-ghstBlue/10 text-ghstNavy" role="status"></div>
-
-          <!-- Acciones del formulario -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
-            <a
-                    id="whatsappSendLink"
-                    href="https://wa.me/593992357521"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-ghstBlue text-white font-semibold text-base hover:bg-ghstNavy transition-colors shadow-soft"
-            >
-              <span>Enviar mensaje</span>
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-              </svg>
-            </a>
-
-            <button
-                    id="resetQuoteBtn"
-                    type="button"
-                    class="px-5 py-3.5 rounded-xl border border-slate-200 text-slate-600 font-semibold text-sm hover:border-ghstNavy hover:text-ghstNavy transition-colors cursor-pointer"
-            >
-              Limpiar
-            </button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- Pie de página sobrio y claro -->
-<footer class="bg-ghstCarbon text-slate-300 py-12 px-5 sm:px-8">
-  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-    <div class="flex items-start sm:items-center gap-4">
-      <!-- Emblema oficial GHST TECH vectorial variante oscura (#11161D) -->
-      <span
-              class="w-12 h-12 rounded-xl bg-ghstCarbon border border-white/15 flex items-center justify-center overflow-hidden shrink-0"
-      >
+    <!-- Pie de página sobrio y claro -->
+    <footer class="bg-ghstCarbon text-slate-300 py-12 px-5 sm:px-8">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-start sm:items-center gap-4">
+          <!-- Emblema oficial GHST TECH vectorial variante oscura (#11161D) -->
+          <span
+            class="w-12 h-12 rounded-xl bg-ghstCarbon border border-white/15 flex items-center justify-center overflow-hidden shrink-0"
+          >
             <svg class="w-10 h-10" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
               <path
-                      d="M68.2 12.2C44.8 12.2 35.4 28.4 35.4 51.6C35.4 67.8 27.6 79.6 10.6 85.4C19.8 92.4 30.8 92.8 39.2 88.2C45.2 85.0 51.6 90.4 47.2 103.6C58.8 104.2 68.4 97.6 75.6 90.4C80.8 85.2 86.2 86.2 90.4 92.8C99.6 86.2 103.2 66.8 103.2 48.2C103.2 26.8 90.4 12.2 68.2 12.2Z"
-                      fill="#FFFFFF"
-                      stroke="#05070A"
-                      stroke-width="7.4"
-                      stroke-linecap="round"
-                      stroke-linejoin="miter"
-                      stroke-miterlimit="10"
+                d="M68.2 12.2C44.8 12.2 35.4 28.4 35.4 51.6C35.4 67.8 27.6 79.6 10.6 85.4C19.8 92.4 30.8 92.8 39.2 88.2C45.2 85.0 51.6 90.4 47.2 103.6C58.8 104.2 68.4 97.6 75.6 90.4C80.8 85.2 86.2 86.2 90.4 92.8C99.6 86.2 103.2 66.8 103.2 48.2C103.2 26.8 90.4 12.2 68.2 12.2Z"
+                fill="#FFFFFF"
+                stroke="#05070A"
+                stroke-width="7.4"
+                stroke-linecap="round"
+                stroke-linejoin="miter"
+                stroke-miterlimit="10"
               />
               <rect x="61.2" y="41.4" width="8.2" height="11.4" rx="4.1" fill="#05070A" />
               <rect x="81.6" y="41.4" width="8.2" height="11.4" rx="4.1" fill="#05070A" />
               <path
-                      d="M69.8 58.6C71.5 62.6 78.9 62.6 80.6 58.6"
-                      stroke="#05070A"
-                      stroke-width="5.6"
-                      stroke-linecap="round"
+                d="M69.8 58.6C71.5 62.6 78.9 62.6 80.6 58.6"
+                stroke="#05070A"
+                stroke-width="5.6"
+                stroke-linecap="round"
               />
             </svg>
           </span>
 
-      <div class="space-y-1.5">
-        <div class="flex items-center gap-2.5">
-          <p class="font-heading font-extrabold text-lg text-white tracking-tight">
-            <span class="text-ghstBlue">fix.</span>ghst.tech
-          </p>
-          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white/10 text-slate-200">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2.5">
+              <p class="font-heading font-extrabold text-lg text-white tracking-tight">
+                <span class="text-ghstBlue">fix.</span>ghst.tech
+              </p>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white/10 text-slate-200">
                 by GHST TECH
               </span>
+            </div>
+            <p class="text-sm text-slate-400">
+              Soporte PC y landing pages · Machachi, Ecuador 
+              
+            </p>
+            <p class="text-sm text-slate-400">
+              
+              0992357521
+            </p>
+            
+          </div>
         </div>
-        <p class="text-sm text-slate-400">
-          Soporte PC y landing pages · Machachi, Ecuador
 
-        </p>
-        <p class="text-sm text-slate-400">
+        
+      </footer>
 
-          0992357521
-        </p>
-
-      </div>
-    </div>
-
-
-</footer>
-
-<script>
-  // Inicialización segura de interacciones y formulario de contacto de WhatsApp
-  document.addEventListener('DOMContentLoaded', () => {
-    try {
-      const WHATSAPP_PHONE = '593992357521';
-
-      // Referencias del menú móvil
-      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-      const mobileMenu = document.getElementById('mobileMenu');
-      const menuIconOpen = document.getElementById('menuIconOpen');
-      const menuIconClose = document.getElementById('menuIconClose');
-      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
-
-      // Referencias del formulario de contacto
-      const quoteForm = document.getElementById('quoteForm');
-      const clientNameInput = document.getElementById('clientName');
-      const serviceTypeSelect = document.getElementById('serviceType');
-      const modalityTypeSelect = document.getElementById('modalityType');
-      const issueDetailInput = document.getElementById('issueDetail');
-      const whatsappSendLink = document.getElementById('whatsappSendLink');
-      const resetQuoteBtn = document.getElementById('resetQuoteBtn');
-      // Referencias de número interactivo y QR estático
-      const copyPhoneBtn = document.getElementById('copyPhoneBtn');
-      const phoneActionBar = document.getElementById('phoneActionBar');
-      const phoneCopiedBadge = document.getElementById('phoneCopiedBadge');
-      const trackingQrImg = document.getElementById('trackingQrImg');
-      const qrCodeContainer = document.getElementById('qrCodeContainer');
-      const serviceButtons = document.querySelectorAll('.select-service-btn');
-      const feedbackBanner = document.getElementById('feedbackBanner');
-
-      let feedbackTimeoutId = null;
-
-      function showFeedback(message) {
-        if (!feedbackBanner) return;
-        feedbackBanner.textContent = message;
-        feedbackBanner.classList.remove('hidden');
-        if (feedbackTimeoutId) {
-          clearTimeout(feedbackTimeoutId);
-        }
-        feedbackTimeoutId = setTimeout(() => {
-          feedbackBanner.classList.add('hidden');
-        }, 3500);
-      }
-
-      function copyToClipboard(text) {
-        const tempTextarea = document.createElement('textarea');
-        tempTextarea.value = text;
-        tempTextarea.setAttribute('readonly', '');
-        tempTextarea.style.position = 'fixed';
-        tempTextarea.style.opacity = '0';
-        document.body.appendChild(tempTextarea);
-        tempTextarea.select();
-
-        let copied = false;
+    <script>
+      // Inicialización segura de interacciones y formulario de contacto de WhatsApp
+      document.addEventListener('DOMContentLoaded', () => {
         try {
-          copied = document.execCommand('copy');
-        } catch (err) {
-          copied = false;
-        }
-        document.body.removeChild(tempTextarea);
-        return copied;
-      }
+          const WHATSAPP_PHONE = '593992357521';
 
-      // Respaldo visual estático si qr_whatsapp_2.png no está disponible en la vista previa
-      function renderFallbackQrVisual() {
-        if (!qrCodeContainer || qrCodeContainer.querySelector('.qr-fallback-matrix')) return;
-        const size = 15;
-        const matrixDiv = document.createElement('div');
-        matrixDiv.className = 'qr-fallback-matrix grid gap-[1px] p-0.5 w-full h-full bg-white';
-        matrixDiv.style.gridTemplateColumns = `repeat(${size}, minmax(0, 1fr))`;
+          // Referencias del menú móvil
+          const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+          const mobileMenu = document.getElementById('mobileMenu');
+          const menuIconOpen = document.getElementById('menuIconOpen');
+          const menuIconClose = document.getElementById('menuIconClose');
+          const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
-        let cellsHtml = '';
-        for (let r = 0; r < size; r++) {
-          for (let c = 0; c < size; c++) {
-            const inTopLeftFinder = r < 5 && c < 5;
-            const inTopRightFinder = r < 5 && c >= size - 5;
-            const inBottomLeftFinder = r >= size - 5 && c < 5;
-            const isFinderBorder =
-                    (inTopLeftFinder && (r === 0 || r === 4 || c === 0 || c === 4)) ||
-                    (inTopRightFinder && (r === 0 || r === 4 || c === size - 5 || c === size - 1)) ||
-                    (inBottomLeftFinder && (r === size - 5 || r === size - 1 || c === 0 || c === 4));
-            const isFinderCore =
-                    (inTopLeftFinder && r >= 1 && r <= 3 && c >= 1 && c <= 3) ||
-                    (inTopRightFinder && r >= 1 && r <= 3 && c >= size - 4 && c <= size - 2) ||
-                    (inBottomLeftFinder && r >= size - 4 && r <= size - 2 && c >= 1 && c <= 3);
-            const isCenterGhostBadge = r >= 6 && r <= 8 && c >= 6 && c <= 8;
-            const pseudoModule = ((r * 7 + c * 13 + (r ^ c) * 3) % 5 === 0) || ((r + c * 2) % 4 === 0);
+          // Referencias del formulario de contacto
+          const quoteForm = document.getElementById('quoteForm');
+          const clientNameInput = document.getElementById('clientName');
+          const serviceTypeSelect = document.getElementById('serviceType');
+          const modalityTypeSelect = document.getElementById('modalityType');
+          const issueDetailInput = document.getElementById('issueDetail');
+          const whatsappSendLink = document.getElementById('whatsappSendLink');
+          const resetQuoteBtn = document.getElementById('resetQuoteBtn');
+          // Referencias de número interactivo y QR estático
+          const copyPhoneBtn = document.getElementById('copyPhoneBtn');
+          const phoneActionBar = document.getElementById('phoneActionBar');
+          const phoneCopiedBadge = document.getElementById('phoneCopiedBadge');
+          const trackingQrImg = document.getElementById('trackingQrImg');
+          const qrCodeContainer = document.getElementById('qrCodeContainer');
+          const serviceButtons = document.querySelectorAll('.select-service-btn');
+          const feedbackBanner = document.getElementById('feedbackBanner');
 
-            let colorClass = 'bg-white';
-            if (isCenterGhostBadge) {
-              colorClass = 'bg-ghstBlue/15';
-            } else if (isFinderBorder || isFinderCore || (!inTopLeftFinder && !inTopRightFinder && !inBottomLeftFinder && pseudoModule)) {
-              colorClass = 'bg-ghstCarbon';
+          let feedbackTimeoutId = null;
+
+          function showFeedback(message) {
+            if (!feedbackBanner) return;
+            feedbackBanner.textContent = message;
+            feedbackBanner.classList.remove('hidden');
+            if (feedbackTimeoutId) {
+              clearTimeout(feedbackTimeoutId);
             }
-            cellsHtml += `<span class="block w-full h-full rounded-[1px] ${colorClass}"></span>`;
+            feedbackTimeoutId = setTimeout(() => {
+              feedbackBanner.classList.add('hidden');
+            }, 3500);
           }
-        }
 
-        matrixDiv.innerHTML = cellsHtml;
-        const ghostCenter = document.createElement('span');
-        ghostCenter.className = 'pointer-events-none absolute inset-0 flex items-center justify-center';
-        ghostCenter.innerHTML = `
+          function copyToClipboard(text) {
+            const tempTextarea = document.createElement('textarea');
+            tempTextarea.value = text;
+            tempTextarea.setAttribute('readonly', '');
+            tempTextarea.style.position = 'fixed';
+            tempTextarea.style.opacity = '0';
+            document.body.appendChild(tempTextarea);
+            tempTextarea.select();
+
+            let copied = false;
+            try {
+              copied = document.execCommand('copy');
+            } catch (err) {
+              copied = false;
+            }
+            document.body.removeChild(tempTextarea);
+            return copied;
+          }
+
+          // Respaldo visual estático si qr_whatsapp_2.png no está disponible en la vista previa
+          function renderFallbackQrVisual() {
+            if (!qrCodeContainer || qrCodeContainer.querySelector('.qr-fallback-matrix')) return;
+            const size = 15;
+            const matrixDiv = document.createElement('div');
+            matrixDiv.className = 'qr-fallback-matrix grid gap-[1px] p-0.5 w-full h-full bg-white';
+            matrixDiv.style.gridTemplateColumns = `repeat(${size}, minmax(0, 1fr))`;
+
+            let cellsHtml = '';
+            for (let r = 0; r < size; r++) {
+              for (let c = 0; c < size; c++) {
+                const inTopLeftFinder = r < 5 && c < 5;
+                const inTopRightFinder = r < 5 && c >= size - 5;
+                const inBottomLeftFinder = r >= size - 5 && c < 5;
+                const isFinderBorder =
+                  (inTopLeftFinder && (r === 0 || r === 4 || c === 0 || c === 4)) ||
+                  (inTopRightFinder && (r === 0 || r === 4 || c === size - 5 || c === size - 1)) ||
+                  (inBottomLeftFinder && (r === size - 5 || r === size - 1 || c === 0 || c === 4));
+                const isFinderCore =
+                  (inTopLeftFinder && r >= 1 && r <= 3 && c >= 1 && c <= 3) ||
+                  (inTopRightFinder && r >= 1 && r <= 3 && c >= size - 4 && c <= size - 2) ||
+                  (inBottomLeftFinder && r >= size - 4 && r <= size - 2 && c >= 1 && c <= 3);
+                const isCenterGhostBadge = r >= 6 && r <= 8 && c >= 6 && c <= 8;
+                const pseudoModule = ((r * 7 + c * 13 + (r ^ c) * 3) % 5 === 0) || ((r + c * 2) % 4 === 0);
+
+                let colorClass = 'bg-white';
+                if (isCenterGhostBadge) {
+                  colorClass = 'bg-ghstBlue/15';
+                } else if (isFinderBorder || isFinderCore || (!inTopLeftFinder && !inTopRightFinder && !inBottomLeftFinder && pseudoModule)) {
+                  colorClass = 'bg-ghstCarbon';
+                }
+                cellsHtml += `<span class="block w-full h-full rounded-[1px] ${colorClass}"></span>`;
+              }
+            }
+
+            matrixDiv.innerHTML = cellsHtml;
+            const ghostCenter = document.createElement('span');
+            ghostCenter.className = 'pointer-events-none absolute inset-0 flex items-center justify-center';
+            ghostCenter.innerHTML = `
               <span class="w-6 h-6 rounded bg-white border border-ghstCarbon/20 flex items-center justify-center">
                 <svg class="w-4 h-4" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                   <path
@@ -929,166 +1015,166 @@
               </span>
             `;
 
-        qrCodeContainer.appendChild(matrixDiv);
-        qrCodeContainer.appendChild(ghostCenter);
-      }
-
-      function handleMissingQrImage() {
-        if (!trackingQrImg) return;
-        trackingQrImg.style.display = 'none';
-        renderFallbackQrVisual();
-      }
-
-      if (trackingQrImg) {
-        trackingQrImg.addEventListener('error', handleMissingQrImage, { once: true });
-        if (trackingQrImg.complete && trackingQrImg.naturalWidth === 0) {
-          handleMissingQrImage();
-        }
-      } else {
-        renderFallbackQrVisual();
-      }
-
-      // Interacción al hacer clic sobre el teléfono 0992357521
-      if (copyPhoneBtn) {
-        copyPhoneBtn.addEventListener('click', () => {
-          const copied = copyToClipboard('0992357521');
-          if (phoneActionBar) {
-            phoneActionBar.classList.remove('hidden');
-            phoneActionBar.classList.add('flex');
+            qrCodeContainer.appendChild(matrixDiv);
+            qrCodeContainer.appendChild(ghostCenter);
           }
-          if (phoneCopiedBadge) {
-            phoneCopiedBadge.textContent = copied
-                    ? 'Número copiado: 0992357521'
-                    : 'Número: 0992357521';
+
+          function handleMissingQrImage() {
+            if (!trackingQrImg) return;
+            trackingQrImg.style.display = 'none';
+            renderFallbackQrVisual();
           }
-        });
-      }
 
-      // Menú móvil
-      function setMobileMenuOpen(isOpen) {
-        if (!mobileMenu || !mobileMenuBtn) return;
-        mobileMenu.classList.toggle('hidden', !isOpen);
-        mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
-        if (menuIconOpen && menuIconClose) {
-          menuIconOpen.classList.toggle('hidden', isOpen);
-          menuIconClose.classList.toggle('hidden', !isOpen);
-        }
-      }
-
-      if (mobileMenuBtn) {
-        mobileMenuBtn.addEventListener('click', () => {
-          const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
-          setMobileMenuOpen(!isExpanded);
-        });
-      }
-
-      mobileNavLinks.forEach((link) => {
-        link.addEventListener('click', () => {
-          setMobileMenuOpen(false);
-        });
-      });
-
-      // Construye el mensaje para WhatsApp únicamente a partir de los campos completados
-      function buildQuoteMessage() {
-        const name = (clientNameInput?.value || '').trim();
-        const service = (serviceTypeSelect?.value || '').trim();
-        const modality = (modalityTypeSelect?.value || '').trim();
-        const detail = (issueDetailInput?.value || '').trim();
-
-        const lines = [];
-        if (name) {
-          lines.push(`Hola GHST TECH (fix.ghst.tech), soy ${name}.`);
-        }
-        if (service) {
-          lines.push(`• Servicio requerido: ${service}`);
-        }
-        if (modality) {
-          lines.push(`• Modalidad preferida: ${modality}`);
-        }
-        if (detail) {
-          lines.push(`• Detalle: ${detail}`);
-        }
-
-        return lines.join('\n');
-      }
-
-      // Actualiza el enlace wa.me dinámicamente con los datos ingresados
-      function updateQuoteLink() {
-        const formattedMessage = buildQuoteMessage();
-        if (whatsappSendLink) {
-          if (formattedMessage) {
-            whatsappSendLink.href = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(formattedMessage)}`;
+          if (trackingQrImg) {
+            trackingQrImg.addEventListener('error', handleMissingQrImage, { once: true });
+            if (trackingQrImg.complete && trackingQrImg.naturalWidth === 0) {
+              handleMissingQrImage();
+            }
           } else {
-            whatsappSendLink.href = `https://wa.me/${WHATSAPP_PHONE}`;
+            renderFallbackQrVisual();
           }
-        }
-      }
 
-      // Escucha cambios en los campos del cotizador
-      [clientNameInput, serviceTypeSelect, modalityTypeSelect, issueDetailInput].forEach((el) => {
-        if (el) {
-          el.addEventListener('input', updateQuoteLink);
-          el.addEventListener('change', updateQuoteLink);
-        }
-      });
+          // Interacción al hacer clic sobre el teléfono 0992357521
+          if (copyPhoneBtn) {
+            copyPhoneBtn.addEventListener('click', () => {
+              const copied = copyToClipboard('0992357521');
+              if (phoneActionBar) {
+                phoneActionBar.classList.remove('hidden');
+                phoneActionBar.classList.add('flex');
+              }
+              if (phoneCopiedBadge) {
+                phoneCopiedBadge.textContent = copied
+                  ? 'Número copiado: 0992357521'
+                  : 'Número: 0992357521';
+              }
+            });
+          }
 
-      // Asegura que el enlace tenga el mensaje actualizado justo al hacer clic o enviar
-      if (whatsappSendLink) {
-        whatsappSendLink.addEventListener('click', () => {
+          // Menú móvil
+          function setMobileMenuOpen(isOpen) {
+            if (!mobileMenu || !mobileMenuBtn) return;
+            mobileMenu.classList.toggle('hidden', !isOpen);
+            mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+            if (menuIconOpen && menuIconClose) {
+              menuIconOpen.classList.toggle('hidden', isOpen);
+              menuIconClose.classList.toggle('hidden', !isOpen);
+            }
+          }
+
+          if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+              const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+              setMobileMenuOpen(!isExpanded);
+            });
+          }
+
+          mobileNavLinks.forEach((link) => {
+            link.addEventListener('click', () => {
+              setMobileMenuOpen(false);
+            });
+          });
+
+          // Construye el mensaje para WhatsApp únicamente a partir de los campos completados
+          function buildQuoteMessage() {
+            const name = (clientNameInput?.value || '').trim();
+            const service = (serviceTypeSelect?.value || '').trim();
+            const modality = (modalityTypeSelect?.value || '').trim();
+            const detail = (issueDetailInput?.value || '').trim();
+
+            const lines = [];
+            if (name) {
+              lines.push(`Hola GHST TECH (fix.ghst.tech), soy ${name}.`);
+            }
+            if (service) {
+              lines.push(`• Servicio requerido: ${service}`);
+            }
+            if (modality) {
+              lines.push(`• Modalidad preferida: ${modality}`);
+            }
+            if (detail) {
+              lines.push(`• Detalle: ${detail}`);
+            }
+
+            return lines.join('\n');
+          }
+
+          // Actualiza el enlace wa.me dinámicamente con los datos ingresados
+          function updateQuoteLink() {
+            const formattedMessage = buildQuoteMessage();
+            if (whatsappSendLink) {
+              if (formattedMessage) {
+                whatsappSendLink.href = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(formattedMessage)}`;
+              } else {
+                whatsappSendLink.href = `https://wa.me/${WHATSAPP_PHONE}`;
+              }
+            }
+          }
+
+          // Escucha cambios en los campos del cotizador
+          [clientNameInput, serviceTypeSelect, modalityTypeSelect, issueDetailInput].forEach((el) => {
+            if (el) {
+              el.addEventListener('input', updateQuoteLink);
+              el.addEventListener('change', updateQuoteLink);
+            }
+          });
+
+          // Asegura que el enlace tenga el mensaje actualizado justo al hacer clic o enviar
+          if (whatsappSendLink) {
+            whatsappSendLink.addEventListener('click', () => {
+              updateQuoteLink();
+            });
+          }
+
+          if (quoteForm) {
+            quoteForm.addEventListener('submit', (event) => {
+              event.preventDefault();
+              updateQuoteLink();
+              if (whatsappSendLink?.href) {
+                window.open(whatsappSendLink.href, '_blank', 'noopener,noreferrer');
+              }
+            });
+          }
+
+          // Permite seleccionar un servicio desde la grilla y desplazar suavemente a contacto
+          serviceButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+              const selectedService = btn.getAttribute('data-service');
+              if (selectedService && serviceTypeSelect) {
+                serviceTypeSelect.value = selectedService;
+                updateQuoteLink();
+                showFeedback(`Servicio "${selectedService}" seleccionado en contacto.`);
+              }
+              const contactSection = document.getElementById('contacto');
+              if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth' });
+              }
+            });
+          });
+
+          // Restablece los campos del formulario
+          if (resetQuoteBtn && quoteForm) {
+            resetQuoteBtn.addEventListener('click', () => {
+              quoteForm.reset();
+              updateQuoteLink();
+              showFeedback('Campos restablecidos.');
+            });
+          }
+
+          // Inicializa el enlace dinámico de WhatsApp
           updateQuoteLink();
-        });
-      }
 
-      if (quoteForm) {
-        quoteForm.addEventListener('submit', (event) => {
-          event.preventDefault();
-          updateQuoteLink();
-          if (whatsappSendLink?.href) {
-            window.open(whatsappSendLink.href, '_blank', 'noopener,noreferrer');
-          }
-        });
-      }
-
-      // Permite seleccionar un servicio desde la grilla y desplazar suavemente a contacto
-      serviceButtons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const selectedService = btn.getAttribute('data-service');
-          if (selectedService && serviceTypeSelect) {
-            serviceTypeSelect.value = selectedService;
-            updateQuoteLink();
-            showFeedback(`Servicio "${selectedService}" seleccionado en contacto.`);
-          }
-          const contactSection = document.getElementById('contacto');
-          if (contactSection) {
-            contactSection.scrollIntoView({ behavior: 'smooth' });
-          }
-        });
-      });
-
-      // Restablece los campos del formulario
-      if (resetQuoteBtn && quoteForm) {
-        resetQuoteBtn.addEventListener('click', () => {
-          quoteForm.reset();
-          updateQuoteLink();
-          showFeedback('Campos restablecidos.');
-        });
-      }
-
-      // Inicializa el enlace dinámico de WhatsApp
-      updateQuoteLink();
-
-      // Respaldo visual para fotografías si alguna imagen externa no carga en un entorno sin conexión
-      document.querySelectorAll('.ghst-photo').forEach((img) => {
-        img.addEventListener('error', () => {
-          if (img.dataset.fallbackApplied === 'true') return;
-          img.dataset.fallbackApplied = 'true';
-          img.style.display = 'none';
-          const parent = img.parentElement;
-          if (!parent) return;
-          const label = img.dataset.fallbackLabel || 'fix.ghst.tech · GHST TECH';
-          const fallbackBox = document.createElement('div');
-          fallbackBox.className = 'w-full h-full min-h-[180px] flex flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-ghstNavy via-ghstCarbon to-slate-900 text-white select-none';
-          fallbackBox.innerHTML = `
+          // Respaldo visual para fotografías si alguna imagen externa no carga en un entorno sin conexión
+          document.querySelectorAll('.ghst-photo').forEach((img) => {
+            img.addEventListener('error', () => {
+              if (img.dataset.fallbackApplied === 'true') return;
+              img.dataset.fallbackApplied = 'true';
+              img.style.display = 'none';
+              const parent = img.parentElement;
+              if (!parent) return;
+              const label = img.dataset.fallbackLabel || 'fix.ghst.tech · GHST TECH';
+              const fallbackBox = document.createElement('div');
+              fallbackBox.className = 'w-full h-full min-h-[180px] flex flex-col items-center justify-center p-5 text-center bg-gradient-to-br from-ghstNavy via-ghstCarbon to-slate-900 text-white select-none';
+              fallbackBox.innerHTML = `
                 <span class="w-10 h-10 rounded-xl bg-ghstBlue/20 border border-ghstBlue/40 flex items-center justify-center text-ghstBlue mb-2.5">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -1097,13 +1183,13 @@
                 <p class="font-heading font-bold text-sm tracking-tight">${label}</p>
                 <p class="text-xs text-slate-300 mt-1">fix.ghst.tech · Foto lista para reemplazar</p>
               `;
-          parent.insertBefore(fallbackBox, img);
-        });
+              parent.insertBefore(fallbackBox, img);
+            });
+          });
+        } catch (error) {
+          console.error('Error al inicializar la página de fix.ghst.tech:', error);
+        }
       });
-    } catch (error) {
-      console.error('Error al inicializar la página de fix.ghst.tech:', error);
-    }
-  });
-</script>
-</body>
-</html>
+    </script>
+  </body>
+  </html>
